@@ -9,6 +9,6 @@ public class JenkinsTest {
    @Test
    public void launch() {
 	   WebDriver driver = new ChromeDriver();
-	   Reporter.log("empty browser is launched");
+	   Reporter.log("empty browser is launched",true);
    }
 }
